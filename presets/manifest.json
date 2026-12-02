@@ -1,0 +1,245 @@
+{
+  "name": "Friendless Dials",
+  "version": "1.0.0",
+  "tested_live_version": "12.4.25b2",
+  "preset_format": "Ableton Audio Effect Rack (.adg)",
+  "verification": {
+    "loaded_in_live": true,
+    "macro_endpoints_checked": true,
+    "dry_branch_excluded_at_full_wet": true,
+    "rendered_audio_comparison": false,
+    "rebranding_preserves_processing": true
+  },
+  "presets": [
+    {
+      "number": 1,
+      "name": "Twist in the Air",
+      "rack_name": "Friendless Dials - Twist in the Air",
+      "file": "Friendless Dials - Twist in the Air.adg",
+      "sha256": "cc5b0505b4dfda94e7296232a7506e894fced9b9c99172f2b659da95c3cad5bc",
+      "bytes": 42190,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Reverb"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Eq8",
+        "Reverb",
+        "StereoGain"
+      ],
+      "notes": [
+        "Stock Reverb is not the proprietary allpass network.",
+        "EQ responses are native approximations; snapshots crossfade audio rather than interpolate filter coefficients.",
+        "Dry/Wet crossfades the shaped original and wet branches.",
+        "Intensity 0 mutes the reverb branch exactly."
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Helium Bumping",
+      "rack_name": "Friendless Dials - Helium Bumping",
+      "file": "Friendless Dials - Helium Bumping.adg",
+      "sha256": "875ceed713137e94934685f39279ad0d5225a88df68d145f8d2abe14435e3cb3",
+      "bytes": 219971,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Delay",
+        "Reverb"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Delay",
+        "Eq8",
+        "Reverb",
+        "StereoGain"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network."
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Glow Limit",
+      "rack_name": "Friendless Dials - Glow Limit",
+      "file": "Friendless Dials - Glow Limit.adg",
+      "sha256": "ee2cc30f18d167a9beb78ec7bc2af0e9c41a8b703f6e8d55e2049808a318b447",
+      "bytes": 242647,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Reverb",
+        "Saturator"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Eq8",
+        "Reverb",
+        "Saturator",
+        "StereoGain"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network.",
+        "Stock Saturator approximates the original reverb saturation."
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Bass Melting Joy",
+      "rack_name": "Friendless Dials - Bass Melting Joy",
+      "file": "Friendless Dials - Bass Melting Joy.adg",
+      "sha256": "4f0bde10c4abf106c54619bb6475ef16e99e96ebb3c85f1537690493ba03808c",
+      "bytes": 339135,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Delay",
+        "Reverb"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Delay",
+        "Eq8",
+        "Reverb",
+        "StereoGain"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network."
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Snack in the Bass",
+      "rack_name": "Friendless Dials - Snack in the Bass",
+      "file": "Friendless Dials - Snack in the Bass.adg",
+      "sha256": "022fc07ea39bd416e26cc9422e2b91fb975b21c762af8755cd88147049ddaf87",
+      "bytes": 332107,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Reverb",
+        "Vocoder",
+        "Phaser-Flanger"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Eq8",
+        "PhaserNew",
+        "Reverb",
+        "StereoGain",
+        "Vocoder"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network.",
+        "Noise-carrier Vocoder approximates broadband input-following noise.",
+        "Phaser-Flanger approximates the original barber-pole phaser; feedback is fixed near its original range.",
+        "Native phaser uses an 8-bar Saw Up cycle; the original phase clock is ppqPos / 48."
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Broken Beats",
+      "rack_name": "Friendless Dials - Broken Beats",
+      "file": "Friendless Dials - Broken Beats.adg",
+      "sha256": "5451083ca9f4b54d7c60aa5cc6cd2540a51bbfbb1012f6c004dce77f23dc68f2",
+      "bytes": 459348,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Delay",
+        "Reverb",
+        "Vocoder",
+        "Phaser-Flanger"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Delay",
+        "Eq8",
+        "PhaserNew",
+        "Reverb",
+        "StereoGain",
+        "Vocoder"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network.",
+        "Noise-carrier Vocoder approximates broadband input-following noise.",
+        "Phaser-Flanger approximates the original barber-pole phaser; feedback is fixed near its original range.",
+        "Native phaser uses an 8-bar Saw Up cycle; the original phase clock is ppqPos / 48."
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Ta-Da Dynamite",
+      "rack_name": "Friendless Dials - Ta-Da Dynamite",
+      "file": "Friendless Dials - Ta-Da Dynamite.adg",
+      "sha256": "7ed576419547ea345334f1b0a7d94a6f105bd928295a258c89000c7a0bfa83c1",
+      "bytes": 567551,
+      "macros": {
+        "Intensity": 64,
+        "Dry / Wet": 127
+      },
+      "effects": [
+        "EQ Eight",
+        "Utility",
+        "Delay",
+        "Reverb",
+        "Vocoder",
+        "Phaser-Flanger"
+      ],
+      "native_device_types": [
+        "AudioBranchMixerDevice",
+        "AudioEffectGroupDevice",
+        "Delay",
+        "Eq8",
+        "PhaserNew",
+        "Reverb",
+        "StereoGain",
+        "Vocoder"
+      ],
+      "notes": [
+        "Native EQ responses and audio crossfades approximate proprietary filters.",
+        "Stock Reverb approximates the proprietary allpass network.",
+        "Noise-carrier Vocoder approximates broadband input-following noise.",
+        "Phaser-Flanger approximates the original barber-pole phaser; feedback is fixed near its original range.",
+        "Native phaser center frequency follows Intensity from 523.251 to 2093.005 Hz."
+      ]
+    }
+  ]
+}

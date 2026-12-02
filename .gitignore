@@ -1,0 +1,19 @@
+__pycache__/
+*.log
+*.npz
+*_state.bin
+static/ghidra_project/
+static/resource_*.bin
+static/embedded_program.decoded.txt
+
+# Private analysis inputs and local Ableton session details.
+/analysis/
+/static/
+/rack_work/
+/racks/
+/ghidra_scripts/
+/*.py
+/*.mjs
+/plugin_metadata.json
+/dist/
+/release-notes.local.md
