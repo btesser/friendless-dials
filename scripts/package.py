@@ -101,7 +101,10 @@ def main() -> None:
     archive = output / f"Friendless-Dials-v{manifest['version']}.zip"
     files = [(path, f"Friendless Dials/{path.name}") for path in paths]
     files += [(manifest_path, "Friendless Dials/manifest.json")]
-    files += [(ROOT / name, name) for name in ("README.md", "LICENSE", "CHANGELOG.md")]
+    files += [
+        (ROOT / name, name)
+        for name in ("README.md", "LICENSE", "CHANGELOG.md", "assets/friendless-dials.webp")
+    ]
     with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for path, name in sorted(files, key=lambda item: item[1]):
             info = zipfile.ZipInfo(name, date_time=(2026, 12, 2, 0, 0, 0))
