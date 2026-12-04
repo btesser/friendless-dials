@@ -1,13 +1,13 @@
 {
   "name": "Friendless Dials",
-  "version": "1.0.0",
-  "tested_live_version": "12.4.25b2",
+  "version": "1.1.0",
+  "tested_live_version": "12.4.16",
   "preset_format": "Ableton Audio Effect Rack (.adg)",
   "verification": {
     "loaded_in_live": true,
     "macro_endpoints_checked": true,
     "dry_branch_excluded_at_full_wet": true,
-    "rendered_audio_comparison": false,
+    "rendered_audio_comparison": true,
     "rebranding_preserves_processing": true
   },
   "presets": [
@@ -16,8 +16,8 @@
       "name": "Twist in the Air",
       "rack_name": "Friendless Dials - Twist in the Air",
       "file": "Friendless Dials - Twist in the Air.adg",
-      "sha256": "cc5b0505b4dfda94e7296232a7506e894fced9b9c99172f2b659da95c3cad5bc",
-      "bytes": 42190,
+      "sha256": "7a1428455c35e7f510f8cb9984bd2cb4227ae0b15475a560074ed1f865e739d7",
+      "bytes": 34793,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -46,8 +46,8 @@
       "name": "Helium Bumping",
       "rack_name": "Friendless Dials - Helium Bumping",
       "file": "Friendless Dials - Helium Bumping.adg",
-      "sha256": "875ceed713137e94934685f39279ad0d5225a88df68d145f8d2abe14435e3cb3",
-      "bytes": 219971,
+      "sha256": "9376cf06da7ffe99206d4da5a35f211acae4900d85ff13978b4447bb799dca9e",
+      "bytes": 185670,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -76,8 +76,8 @@
       "name": "Glow Limit",
       "rack_name": "Friendless Dials - Glow Limit",
       "file": "Friendless Dials - Glow Limit.adg",
-      "sha256": "ee2cc30f18d167a9beb78ec7bc2af0e9c41a8b703f6e8d55e2049808a318b447",
-      "bytes": 242647,
+      "sha256": "68a3d8c399256ce64abca431f54fa7efc16b2138a3d44b86db7dcb73330c49b2",
+      "bytes": 206503,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -107,8 +107,8 @@
       "name": "Bass Melting Joy",
       "rack_name": "Friendless Dials - Bass Melting Joy",
       "file": "Friendless Dials - Bass Melting Joy.adg",
-      "sha256": "4f0bde10c4abf106c54619bb6475ef16e99e96ebb3c85f1537690493ba03808c",
-      "bytes": 339135,
+      "sha256": "ab0e727c4976cd7d62f2314f0466a4ae0df6ae5c032ba8ff8eb5c3847743ab24",
+      "bytes": 270410,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -137,8 +137,8 @@
       "name": "Snack in the Bass",
       "rack_name": "Friendless Dials - Snack in the Bass",
       "file": "Friendless Dials - Snack in the Bass.adg",
-      "sha256": "022fc07ea39bd416e26cc9422e2b91fb975b21c762af8755cd88147049ddaf87",
-      "bytes": 332107,
+      "sha256": "d363ed44192374fb189cdbb40e7a07ce400aaf13fbdda4edbc16679380fd9bef",
+      "bytes": 282680,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -172,8 +172,8 @@
       "name": "Broken Beats",
       "rack_name": "Friendless Dials - Broken Beats",
       "file": "Friendless Dials - Broken Beats.adg",
-      "sha256": "5451083ca9f4b54d7c60aa5cc6cd2540a51bbfbb1012f6c004dce77f23dc68f2",
-      "bytes": 459348,
+      "sha256": "8f8e572eb0b7af576cfcee7333c850e4ed532a4575b9b446ae6d641bc13026e2",
+      "bytes": 371079,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127
@@ -209,8 +209,8 @@
       "name": "Ta-Da Dynamite",
       "rack_name": "Friendless Dials - Ta-Da Dynamite",
       "file": "Friendless Dials - Ta-Da Dynamite.adg",
-      "sha256": "7ed576419547ea345334f1b0a7d94a6f105bd928295a258c89000c7a0bfa83c1",
-      "bytes": 567551,
+      "sha256": "928aa688a3b8d0ce553c1a795d8e0f7a3d72a0456e9bb0d4eb239c52f0fa3e93",
+      "bytes": 464601,
       "macros": {
         "Intensity": 64,
         "Dry / Wet": 127

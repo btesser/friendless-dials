@@ -43,7 +43,11 @@ The delays follow Live’s tempo. The noise layers use Vocoder’s internal nois
 
 ## Sound and performance
 
-These are stock-device interpretations of build-up effects. The filter states crossfade between rack chains, and the layered snapshots can be CPU-heavy. Start with one instance in your set. All seven racks were checked at the Intensity endpoints and for Dry / Wet routing in Live.
+These are stock-device interpretations of build-up effects. The filter states still crossfade between rack chains. The v1.1.0 source build uses fewer processing devices by moving eligible fixed gains to the rack's chain mixers and pruning redundant filter snapshots.
+
+All seven optimized racks imported individually into Live 12 Suite 12.4.16 and were compared with v1.0.0 as inserts and as fully wet Return tracks. The largest measured RMS difference during an Intensity ramp was 0.132 dB on the test fixture.
+
+On four-track fixtures on one laptop, Live's median playback CPU readings moved from 3% to 2% for Twist in the Air and from 16% to 15% for Ta-Da Dynamite, with overlapping ranges in both comparisons. In a separate follow-up on the same laptop, matched Live sets opened about 19–20% faster on warm runs.
 
 ## Validate and package
 
@@ -53,7 +57,7 @@ The editable `.adg` files and the [preset manifest](presets/manifest.json) live 
 python scripts/package.py
 ```
 
-The outputs are `dist/Friendless-Dials-v1.0.0.zip` and `dist/SHA256SUMS.txt`. The validator checks device types, macro defaults, preset IDs, and full-wet routing.
+The outputs are `dist/Friendless-Dials-v1.1.0.zip` and `dist/SHA256SUMS.txt`. The validator checks device types, macro defaults, preset IDs, and full-wet routing.
 
 ## License
 
